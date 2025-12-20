@@ -10,6 +10,7 @@ IP blocks:
     - GPIO: AXI GPIO
     - Timers: AXi Timers
     - RAM: Block memory Generator & AXI BRAM controller
+    - UART: AXI Uart 
 
 The IPs will communicate in AXI Lite because Vivado allows an easy use of it.
 The project will work at 125MHz using the internal clock of the Arty Z7.

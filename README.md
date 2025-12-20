@@ -4,3 +4,14 @@ This project use FPGA conected with external button. When it is pressed an exter
 Architecture:
     - Vivado: Contains the hardware part of the project
     - Firmware: Contains the software part of the project
+
+IP blocks:
+    - Processor: Zynq Z7
+    - GPIO: AXI GPIO
+    - Timers: AXi Timers
+    - RAM: Block memory Generator & AXI BRAM controller
+
+The IPs will communicate in AXI Lite because Vivado allows an easy use of it.
+The project will work at 125MHz using the internal clock of the Arty Z7.
+Anyway, if it is necessary, clock wizar may be added to adapt this signal for further requirements.
+
